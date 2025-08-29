@@ -93,25 +93,17 @@ The scope of testing covered:
 <details>
   <summary>▶ As Show ></summary>
 
-  ### 🖼️ Screenshot 1 – Login Screen
-  <img src="screenshots/Screenshot_20250829_095057.png" alt="Login Screen" width="300"/>
-
-  ### 🖼️ Screenshot 2 – Profile view
-  <img src="screenshots/Screenshot 2025-08-29 101322.png" alt="OTP Verification" width="300"/>
-
-  ### 🖼️ Screenshot 3 – Profile Page
-  <img src="screenshots/Screenshot 2025-08-29 101513.png" alt="Profile Page" width="300"/>
-
-  ### 🖼️ Screenshot 4 – Explore
-  <img src="screenshots/Screenshot 2025-08-29 101540.png" alt="Chat Module" width="300"/>
-
-  ### 🖼️ Screenshot 5 – create profile
-  <img src="screenshots/Screenshot_20250829_095014.png" alt="Group Management" width="300"/>
-
-  ### 🖼️ Screenshot 6 – Settings Page
-  <img src="screenshots/settings.png" alt="Settings Page" width="300"/>
+  <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+    <img src="screenshots/Screenshot_20250829_095057.png" alt="Login Screen" width="250"/>
+    <img src="screenshots/Screenshot 2025-08-29 101322.png" alt="Profile View" width="250"/>
+    <img src="screenshots/Screenshot 2025-08-29 101513.png" alt="Profile Page" width="250"/>
+    <img src="screenshots/Screenshot 2025-08-29 101540.png" alt="Explore" width="250"/>
+    <img src="screenshots/Screenshot_20250829_095014.png" alt="Create Profile" width="250"/>
+    <img src="screenshots/settings.png" alt="Settings Page" width="250"/>
+  </div>
 
 </details>
+
 
 ---
 
